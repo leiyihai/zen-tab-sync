@@ -1,0 +1,67 @@
+{
+  "manifest_version": 2,
+  "name": "Zen Tab Sync",
+  "version": "1.0.0",
+  "description": "通过百度网盘同步 Zen 浏览器的工作区、常驻标签页、固定标签页和普通标签页",
+  "author": "Zen Tab Sync",
+  "homepage_url": "https://github.com/zen-tab-sync",
+  "default_locale": "zh_CN",
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "zen-tab-sync@local",
+      "strict_min_version": "120.0"
+    }
+  },
+
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  },
+
+  "permissions": [
+    "tabs",
+    "storage",
+    "alarms",
+    "identity",
+    "notifications",
+    "unlimitedStorage"
+  ],
+
+  "optional_permissions": [],
+
+  "background": {
+    "scripts": [
+      "lib/storage.js",
+      "lib/baidu-api.js",
+      "lib/sync-engine.js",
+      "background.js"
+    ]
+  },
+
+  "browser_action": {
+    "default_title": "Zen Tab Sync",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png"
+    }
+  },
+
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": false
+  },
+
+  "experiment_apis": {
+    "zenWorkspaceSync": {
+      "schema": "experiments/zen-workspace-api/schema.json",
+      "parent": {
+        "scopes": ["addon_parent"],
+        "paths": [["zenWorkspaceSync"]],
+        "script": "experiments/zen-workspace-api/implementation.js"
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "namespace": "zenWorkspaceSync",
+    "description": "同步 Zen 浏览器工作区数据的特权 API",
+    "functions": [
+      {
+        "name": "getAllWorkspaceData",
+        "type": "function",
+        "async": true,
+        "description": "获取所有工作区及其标签页的完整数据",
+        "parameters": [],
+        "returns": {
+          "type": "object",
+          "description": "包含所有工作区和标签页的数据",
+          "additionalProperties": true
+        }
+      },
+      {
+        "name": "restoreWorkspaceData",
+        "type": "function",
+        "async": true,
+        "description": "恢复工作区数据（创建缺失的工作区和标签页）",
+        "parameters": [
+          {
+            "name": "data",
+            "type": "object",
+            "description": "要恢复的工作区数据，与 getAllWorkspaceData 输出格式相同",
+            "additionalProperties": true
+          }
+        ]
+      },
+      {
+        "name": "getVersion",
+        "type": "function",
+        "async": true,
+        "description": "获取当前 Zen 浏览器版本号",
+        "parameters": [],
+        "returns": {
+          "type": "string"
+        }
+      }
+    ]
+  }
+]

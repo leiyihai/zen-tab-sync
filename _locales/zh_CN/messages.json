@@ -1,0 +1,58 @@
+{
+  "extensionName": {
+    "message": "Zen Tab Sync",
+    "description": "扩展名称"
+  },
+  "extensionDescription": {
+    "message": "通过百度网盘同步 Zen 浏览器的工作区、常驻标签页、固定标签页和普通标签页",
+    "description": "扩展描述"
+  },
+  "browserActionTitle": {
+    "message": "Zen Tab Sync - 工作区同步",
+    "description": "浏览器按钮标题"
+  },
+  "uploadToCloud": {
+    "message": "上传到云端",
+    "description": "上传按钮文字"
+  },
+  "downloadFromCloud": {
+    "message": "从云端恢复",
+    "description": "下载按钮文字"
+  },
+  "settings": {
+    "message": "设置",
+    "description": "设置按钮文字"
+  },
+  "notLoggedIn": {
+    "message": "未登录",
+    "description": "未登录状态文字"
+  },
+  "loggedIn": {
+    "message": "已登录",
+    "description": "已登录状态文字"
+  },
+  "syncSuccess": {
+    "message": "同步成功",
+    "description": "同步成功通知"
+  },
+  "syncFailed": {
+    "message": "同步失败",
+    "description": "同步失败通知"
+  },
+  "syncing": {
+    "message": "正在同步...",
+    "description": "同步中状态"
+  },
+  "ready": {
+    "message": "就绪",
+    "description": "就绪状态"
+  },
+  "workspaces": {
+    "message": "工作区",
+    "description": "工作区标签"
+  },
+  "tabs": {
+    "message": "标签页",
+    "description": "标签页标签"
+  }
+}

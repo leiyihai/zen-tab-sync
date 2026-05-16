@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zen Tab Sync</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- 头部 -->
+    <header class="header">
+      <div class="header-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M12 6v6l4 2"/>
+        </svg>
+      </div>
+      <h1 class="header-title">Zen Tab Sync</h1>
+    </header>
+
+    <!-- 状态卡片 -->
+    <div class="status-card" id="statusCard">
+      <div class="status-indicator" id="statusIndicator">
+        <span class="status-dot idle"></span>
+        <span class="status-text" id="statusText">就绪</span>
+      </div>
+      <div class="status-time" id="statusTime"></div>
+    </div>
+
+    <!-- 同步操作按钮 -->
+    <div class="actions">
+      <button class="btn btn-primary" id="btnUpload" disabled>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+          <polyline points="17 8 12 3 7 8"/>
+          <line x1="12" y1="3" x2="12" y2="15"/>
+        </svg>
+        <span>上传到云端</span>
+      </button>
+      <button class="btn btn-secondary" id="btnDownload" disabled>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        <span>从云端恢复</span>
+      </button>
+    </div>
+
+    <!-- 快速信息 -->
+    <div class="info-section" id="infoSection">
+      <div class="info-row">
+        <span class="info-label">工作区</span>
+        <span class="info-value" id="workspaceCount">-</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">标签页</span>
+        <span class="info-value" id="tabCount">-</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">百度网盘</span>
+        <span class="info-value" id="baiduStatus">未登录</span>
+      </div>
+    </div>
+
+    <!-- 进度条 -->
+    <div class="progress-bar hidden" id="progressBar">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <!-- 确认对话框（恢复确认） -->
+    <div class="confirm-overlay hidden" id="confirmOverlay">
+      <div class="confirm-dialog">
+        <h3>确认恢复</h3>
+        <p id="confirmMessage"></p>
+        <div class="confirm-actions">
+          <button class="btn btn-secondary btn-sm" id="btnCancel">取消</button>
+          <button class="btn btn-primary btn-sm" id="btnConfirm">确认恢复</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 底部 -->
+    <footer class="footer">
+      <button class="btn-link" id="btnSettings">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="3"/>
+          <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+        </svg>
+        设置
+      </button>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
